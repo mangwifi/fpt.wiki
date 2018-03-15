@@ -1,6 +1,6 @@
 ## Đăng ký lắp mạng internet cáp quang FPT tại Bình Dương nhận Khuyến mãi Lớn
 
-**Cùng xem những gói cước cáp quang FPT Bình Dương phù hợp với nhu cầu sử dụng internet của gia đình mình nhất và theo dõi nhưng thủ tục, khuyến mãi khi đăng ký lắp mạng FPT Bình Dương qua bài viết này nhé.**
+**Cùng xem những gói cước [cáp quang FPT Bình Dương](https://github.com/mangwifi/fpt/wiki/Dang-ky-lap-mang-internet-cap-quang-FPT-tai-Binh-Duong-nhan-Khuyen-mai-Lon) phù hợp với nhu cầu sử dụng internet của gia đình mình nhất và theo dõi nhưng thủ tục, khuyến mãi khi đăng ký lắp mạng FPT Bình Dương qua bài viết này nhé.**
 
 ===>> Trang web chính thức của dịch vụ internet FPT tại đây: **[https://internetfpt.vn](https://internetfpt.vn)**
 
