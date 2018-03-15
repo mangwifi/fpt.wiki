@@ -20,7 +20,7 @@ _- Bảng giá trên chưa bao gồm 10% thuế VAT._
 * Trả trước 6 tháng: Miễn phí hòa mạng
 * Trả trước 1 năm: Miễn phí hòa mạng + Miễn phí tháng cước thứ 13 
 
-===>> Click vào đây để đăng ký lắp mạng FPT Bình Dương TRỰC TUYẾN: **[https://internetfpt.vn/lap-mang-internet-cap-quang-fpt-binh-duong/](https://internetfpt.vn/lap-mang-internet-cap-quang-fpt-binh-duong/)**
+===>> Đăng ký lắp mạng FPT Bình Dương TRỰC TUYẾN tại đây: **[https://internetfpt.vn/lap-mang-internet-cap-quang-fpt-binh-duong/](https://internetfpt.vn/lap-mang-internet-cap-quang-fpt-binh-duong/)**
 
 **Quy định đặt cọc với khách hàng thuê nhà man đăng ký các gói ADSL và GPON:**
 
