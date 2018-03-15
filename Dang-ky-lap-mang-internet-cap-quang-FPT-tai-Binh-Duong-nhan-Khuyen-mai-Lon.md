@@ -39,6 +39,7 @@ Gói Combo Internet và truyền hình FPT Bình Dương được coi là một 
 * Phí hòa mạng : 700.000vnđ
 * Trang bị miễn phí: 01 Modem wifi 4 cổng + 01 Bộ giải mã HD Box.
 * Mỗi Tivi sử dụng 01 HD Box, từ Box thứ 2 - 5: 700.000 đồng/Box, cước cộng thêm 20.000 đồng/tháng/Box 
+
 **Ưu đãi cho khách hàng trả trước:**
 * Trả trước 6 tháng: Miễn phí hòa mạng + Tặng tháng cước thứ 7
 * Trả trước 12 tháng: Miễn phí hòa mạng + Tặng tháng cước thứ 13, 14
