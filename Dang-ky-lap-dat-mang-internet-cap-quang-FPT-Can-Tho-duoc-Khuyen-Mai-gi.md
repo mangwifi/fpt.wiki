@@ -16,7 +16,7 @@ Các cá nhân và hộ gia đình thường có nhu cầu sử dụng gói cư�
 
 ===>> Click vào đây để Đăng ký lắp đặt TRỰC TUYẾN: **[https://internetfpt.vn/lap-mang-cap-quang-fpt-can-tho/](https://internetfpt.vn/lap-mang-cap-quang-fpt-can-tho/)**
 
-## Gói cước combo internet và Truyền hình FPT Cần Thơ
+## 2. Gói cước combo internet và Truyền hình FPT Cần Thơ
 
 Truyền hình FPT mang cả một thế giới giải trí đa sắc màu đến với ngôi nhà bạn. Với 180 kênh truyền hình đáp ứng nhu cầu giải trí trong mọi lĩnh vực cuộc sống, từ kinh tế, văn hóa tới phim truyện, thể thao, ca nhạc,… hứa hẹn sẽ mang đến cho bạn và người thân trong gia đình những giây phút sảng khoái, thư giãn sau những giờ làm việc căng thẳng. Gói cước combo bao gồm cả 2 dịch vụ **[FPT internet](https://github.com/internetwifi/FPT/wiki/5-ly-do-ban-nen-lap-mang-Internet-FPT-ngay-hom-nay)** và Truyền hình FPT tại Cần Thơ có giá cước rất hấp dẫn:
 
@@ -24,7 +24,7 @@ Truyền hình FPT mang cả một thế giới giải trí đa sắc màu đế
 
 ===>> Tìm hiểu Truyền hình FPT có gì hay tại đây: **[https://internetfpt.vn/lap-dat-truyen-hinh-cap-fpt/](https://internetfpt.vn/lap-dat-truyen-hinh-cap-fpt/)**
 
-## Các gói cước internet FPT tại Cần Thơ dành cho doanh nghiệp và tiệm net
+## 3. Các gói cước internet FPT tại Cần Thơ dành cho doanh nghiệp và tiệm net
 
 Do đặc thù sử dụng nhiều thiết bị cùng kết nối internet trong một lúc nên các doanh nghiệp và tiệm net cần có tốc độ đường truyền mạng lớn, tính ổn định và bảo mật cao nên việc lựa chọn nhà cung cấp cùng gói cước thích hợp không phải là điều dễ dàng. Dưới đây là bảng thông tin về tốc độ đường truyền cùng chi phí dịch vụ của các gói cước mạng cáp quang FPT dành cho nhóm đối tượng này:
 
