@@ -1,6 +1,6 @@
 # Đăng ký lắp đặt mạng internet cáp quang FPT Cần Thơ được Khuyến Mãi gì?
 
-**Chi tiết các gói cước internet cáp quang FPT tại Cần Thơ và các chương trình khuyến mãi khi đăng ký lắp mạng FPT Cần Thơ, các thủ tục đăng ký, quy trình lắp đặt sẽ có tại bài viết này, cùng theo dõi:**
+**Chi tiết các gói cước internet cáp quang FPT tại Cần Thơ và các chương trình khuyến mãi khi đăng ký [lắp mạng FPT Cần Thơ](https://github.com/mangwifi/fpt/wiki/Dang-ky-lap-dat-mang-internet-cap-quang-FPT-Can-Tho-duoc-Khuyen-Mai-gi), các thủ tục đăng ký, quy trình lắp đặt sẽ có tại bài viết này, cùng theo dõi:**
 
 Cần Thơ là một tỉnh thuộc vùng đồng bằng sông Cửu Long, có tốc độ phát triển kinh tế cao và trong tương lai không xa đây sẽ là trung tâm kinh tế, văn hóa của khu vực. Đi cùng với sự phát triển này thì đời sống của con người ngày càng được nâng cao với những đòi hỏi khắt khe hơn về các loại hình dịch vụ, trong đó có dịch vụ internet tốc độ cao.
 
