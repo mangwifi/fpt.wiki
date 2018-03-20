@@ -1,6 +1,6 @@
 # Đăng ký lắp mạng internet cáp quang FPT tại Quy Nhơn - Bình Định nhận Ưu đãi lớn
 
-**Các gói cước cáp quang FPT tại Quy Nhơn và tỉnh Bình Định có giá cước rẻ chỉ từ 170k/tháng, khi đăng ký lắp mạng FPT tại Quy Nhơn, Bình Định bạn sẽ được nhận nhiều khuyến mãi lớn như: _Miễn phí Modem Wifi + tặng tháng cước..._ Xem chi tiết qua bài viết này nhé!**
+**Các gói cước cáp quang FPT tại Quy Nhơn và tỉnh Bình Định có giá cước rẻ chỉ từ 170k/tháng, khi đăng ký [lắp mạng FPT Quy Nhơn](https://github.com/mangwifi/fpt/wiki/Dang-ky-lap-mang-internet-cap-quang-FPT-tai-Quy-Nhon-va-Binh-Dinh-nhan-Uu-Dai-Lon), Bình Định bạn sẽ được nhận nhiều khuyến mãi lớn như: _Miễn phí Modem Wifi + tặng tháng cước..._ Xem chi tiết qua bài viết này nhé!**
 
 FPT Telecom được nhiều người đánh giá cao về chất lượng cơ sở hạ tầng cung cấp dịch vụ mạng internet tại thị trường Việt Nam, là nhà mạng đầu tiên có thể phủ sóng cáp quang FTTH tới các tỉnh thành trên cả nước, trong đó có thành phố Quy Nhơn tỉnh Bình Định.
 
