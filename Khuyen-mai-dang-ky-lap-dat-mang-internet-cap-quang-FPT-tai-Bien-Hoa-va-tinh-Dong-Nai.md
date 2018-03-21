@@ -64,4 +64,5 @@ FPT Telecom là một trong những nhà cung cấp mạng uy tín và chất l�
 
 Xem thêm:
 
-* Fanpage FPT: **[https://vi-vn.facebook.com/SodienthoaiTongdaiFPTTelecom/](https://vi-vn.facebook.com/SodienthoaiTongdaiFPTTelecom/)**
+- Fanpage FPT: **[https://vi-vn.facebook.com/SodienthoaiTongdaiFPTTelecom/](https://vi-vn.facebook.com/SodienthoaiTongdaiFPTTelecom/)**
+- Khuyến mãi **[lắp mạng FPT Bắc Ninh](https://github.com/mangwifi/fpt/wiki/Dang-ky-lap-mang-internet-cap-quang-FPT-tai-Bac-Ninh-can-chu-y-gi)**
