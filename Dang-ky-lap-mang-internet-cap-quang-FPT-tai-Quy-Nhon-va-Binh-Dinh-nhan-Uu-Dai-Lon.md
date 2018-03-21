@@ -68,3 +68,4 @@ Trên đây là những gói cước internet được FPT Telecom triển khai 
 
 Xem thêm:
 * Fanpage của FPT: **[https://vi-vn.facebook.com/SodienthoaiTongdaiFPTTelecom/](https://vi-vn.facebook.com/SodienthoaiTongdaiFPTTelecom/)**
+* Khuyến mãi **[lắp mạng FPT Biên Hòa Đồng Nai](https://github.com/mangwifi/fpt/wiki/Khuyen-mai-dang-ky-lap-dat-mang-internet-cap-quang-FPT-tai-Bien-Hoa-va-tinh-Dong-Nai)**
